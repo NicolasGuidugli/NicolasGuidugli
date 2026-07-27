@@ -15,7 +15,6 @@ Nas horas vagas, você me acha nos games. 🎮
 [![Java](https://skillicons.dev/icons?i=java)](https://java.com)
 [![Spring Boot](https://skillicons.dev/icons?i=spring)](https://spring.io)
 [![Hibernate](https://skillicons.dev/icons?i=hibernate)](https://hibernate.org)
-[![REST API](https://skillicons.dev/icons?i=fastapi)](https://developer.mozilla.org/docs/Web/HTTP)
 [![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io)
 
 ### Front-end
