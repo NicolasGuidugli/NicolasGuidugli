@@ -4,7 +4,7 @@
 
 Sou um desenvolvedor full stack de 23 anos, estudante de Análise e Desenvolvimento de Sistemas na **UNIVATES**.  
 Gosto de idealizar projetos, criar sistemas do zero e contribuir com projetos open source.  
-Acredito que boas ideias ganham vida quando pessoas certas conversam — adoro networking, trocar ideias e discutir projetos.  
+Acredito que boas ideias ganham vida quando pessoas certas conversam — curto networking, trocar ideias e discutir projetos.  
 Nas horas vagas, você me acha nos games. 🎮
 
 ---
